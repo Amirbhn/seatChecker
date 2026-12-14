@@ -1,1 +1,301 @@
-{}
+{
+  "failures": 0,
+  "initialized": true,
+  "intakes": {
+    "26-0403": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0408": {
+      "dates": "Jan 04 to Mar 12, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0409": {
+      "dates": "Jan 04 to Mar 12, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0410": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0453": {
+      "dates": "Jan 04 to Mar 12, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0454": {
+      "dates": "Jan 04 to Mar 12, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0455": {
+      "dates": "Jan 04 to Mar 12, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0456": {
+      "dates": "Jan 04 to Mar 12, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0458": {
+      "dates": "Jan 04 to Mar 12, 2027",
+      "location": "DW Poppy Secondary - Langley - Langley",
+      "note": "Criminal Record Check Required",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0464": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0465": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0466": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-0469": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "DW Poppy Secondary - Langley - Langley",
+      "note": "Criminal Record Check Required",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "26-2276": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "Evening Class",
+      "status": "FULL",
+      "times": "14:30 - 21:15"
+    },
+    "26-2277": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "Evening Class",
+      "status": "FULL",
+      "times": "14:30 - 21:15"
+    },
+    "26-2278": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "Evening Class",
+      "status": "FULL",
+      "times": "14:30 - 21:15"
+    },
+    "26-2279": {
+      "dates": "Mar 15 to May 21, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0236": {
+      "dates": "May 25 to Jul 30, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0237": {
+      "dates": "May 25 to Jul 30, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0238": {
+      "dates": "May 25 to Jul 30, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0245": {
+      "dates": "Aug 03 to Oct 08, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0246": {
+      "dates": "Aug 03 to Oct 08, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0253": {
+      "dates": "Oct 12 to Dec 17, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0255": {
+      "dates": "Oct 12 to Dec 17, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0256": {
+      "dates": "Oct 12 to Dec 17, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0257": {
+      "dates": "Oct 12 to Dec 17, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0261": {
+      "dates": "Oct 12 to Dec 17, 2027",
+      "location": "DW Poppy Secondary - Langley - Langley",
+      "note": "Criminal Record Check Required",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0267": {
+      "dates": "Jan 04 to Mar 10, 2028",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0268": {
+      "dates": "Jan 04 to Mar 10, 2028",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0269": {
+      "dates": "Jan 04 to Mar 10, 2028",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0270": {
+      "dates": "Jan 04 to Mar 10, 2028",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0272": {
+      "dates": "Jan 04 to Mar 10, 2028",
+      "location": "DW Poppy Secondary - Langley - Langley",
+      "note": "Criminal Record Check Required",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0278": {
+      "dates": "Mar 13 to May 19, 2028",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0279": {
+      "dates": "Mar 13 to May 19, 2028",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0283": {
+      "dates": "Mar 13 to May 19, 2028",
+      "location": "DW Poppy Secondary - Langley - Langley",
+      "note": "Criminal Record Check Required",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-0458": {
+      "dates": "May 25 to Jul 30, 2027",
+      "location": "DW Poppy Secondary - Langley - Langley",
+      "note": "Criminal Record Check Required",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-1569": {
+      "dates": "May 25 to Jul 30, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-1570": {
+      "dates": "May 25 to Jul 30, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "Evening Class",
+      "status": "FULL",
+      "times": "14:30 - 21:15"
+    },
+    "27-1571": {
+      "dates": "May 25 to Jul 30, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "Evening Class",
+      "status": "FULL",
+      "times": "14:30 - 21:15"
+    },
+    "27-1572": {
+      "dates": "Aug 03 to Oct 08, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-1575": {
+      "dates": "Aug 03 to Oct 08, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    },
+    "27-1576": {
+      "dates": "Aug 03 to Oct 08, 2027",
+      "location": "Burnaby Campus - Burnaby SE1",
+      "note": "",
+      "status": "FULL",
+      "times": "07:30 - 14:30"
+    }
+  },
+  "last_checked": "2026-12-14"
+}
